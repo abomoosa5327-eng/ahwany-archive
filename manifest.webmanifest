@@ -1,0 +1,24 @@
+{
+ "name": "أرشيف الشيخ أحمد الأهواني",
+ "short_name": "أحمد الأهواني",
+ "lang": "ar",
+ "dir": "rtl",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f6f2e8",
+ "theme_color": "#0f5c4d",
+ "description": "مقالات وكتابات وردود على الشبهات",
+ "icons": [
+  {
+   "src": "./icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "./icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
